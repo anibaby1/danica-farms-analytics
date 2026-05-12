@@ -1,0 +1,491 @@
+Date,Customer,Gender,Category,Channel,Unit_Price,Qty,Amount,Payment,Week,Month,Month_num
+2026-01-01,Ngozi,Female,Egg(Medium),Wholesale,4800.0,30.0,144000.0,First Monie wallet,1,Jan,1
+2026-01-02,Anwuri,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,1,Jan,1
+2026-01-02,Beatrice Amadi Eze,Male,Egg(Medium),Wholesale,4800.0,24.0,115200.0,First Bank,1,Jan,1
+2026-01-02,Beatrice Amadi Eze,Male,Egg(Big),Wholesale,5300.0,2.0,10600.0,First Bank,1,Jan,1
+2026-01-02,Uchechi,Female,Egg(Big),Wholesale,5300.0,80.0,424000.0,First Monie wallet,1,Jan,1
+2026-01-02,Uchechi,Female,Egg(Medium),Wholesale,4800.0,20.0,96000.0,First Monie wallet,1,Jan,1
+2026-01-03,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Bank,1,Jan,1
+2026-01-03,Joy Rukpokwu,Female,Egg(Medium),Wholesale,4800.0,18.0,86400.0,First Bank,1,Jan,1
+2026-01-04,Walk-in,Male,Egg(Medium),Retail,4800.0,3.0,14400.0,First Monie wallet,1,Jan,1
+2026-01-04,Walk-in,Male,Egg(Big),Retail,5300.0,4.0,21200.0,First Monie wallet,1,Jan,1
+2026-01-05,Walk-in,Male,Egg(Big),Retail,5300.0,3.0,15900.0,First Monie wallet,2,Jan,1
+2026-01-05,Walk-in,Female,Egg(Small),Retail,4000.0,3.0,12000.0,First Monie wallet,2,Jan,1
+2026-01-05,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,2,Jan,1
+2026-01-05,Uchechi,Female,Egg(Small),Wholesale,4800.0,20.0,96000.0,First Monie wallet,2,Jan,1
+2026-01-05,Onyi,Female,Egg(Medium),Wholesale,5000.0,60.0,300000.0,First Bank,2,Jan,1
+2026-01-05,Onyi,Female,Egg(Big),Wholesale,5300.0,40.0,212000.0,First Bank,2,Jan,1
+2026-01-05,Joshua,Male,Egg(Big),Wholesale,5300.0,70.0,371000.0,First Bank,2,Jan,1
+2026-01-06,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,2,Jan,1
+2026-01-06,Joy Omagwa,Female,Egg(Medium),Wholesale,4800.0,16.0,76800.0,First Monie wallet,2,Jan,1
+2026-01-06,Michael,Male,Egg(Medium),Wholesale,5000.0,13.0,65000.0,First Monie wallet,2,Jan,1
+2026-01-06,Walk-in,Male,Egg(Small),Retail,4000.0,2.0,8000.0,First Monie wallet,2,Jan,1
+2026-01-07,Anwuri,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,2,Jan,1
+2026-01-07,Walk-in,Female,Egg(Medium),Retail,4800.0,1.0,4800.0,First Monie wallet,2,Jan,1
+2026-01-07,Walk-in,Male,Egg(Big),Retail,5300.0,2.0,10600.0,First Monie wallet,2,Jan,1
+2026-01-07,Beatrice Amadi Eze,Male,Egg(Medium),Wholesale,4800.0,20.0,96000.0,First Bank,2,Jan,1
+2026-01-07,Uche Utochukwu,Female,Egg(Medium),Wholesale,4800.0,200.0,960000.0,First Monie wallet,2,Jan,1
+2026-01-08,Joshua,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,2,Jan,1
+2026-01-08,Paul,Male,Egg(Big),Wholesale,5300.0,150.0,795000.0,First Bank,2,Jan,1
+2026-01-08,Joy Rukpokwu,Female,Egg(Medium),Wholesale,4800.0,37.0,177600.0,First Bank,2,Jan,1
+2026-01-08,Others,Female,Egg(Big),Wholesale,5300.0,1.0,5300.0,First Monie wallet,2,Jan,1
+2026-01-08,Others,Male,Egg(Medium),Wholesale,4800.0,4.0,19200.0,First Monie wallet,2,Jan,1
+2026-01-09,Others,Male,Egg(Big),Wholesale,5300.0,13.0,68900.0,First Monie wallet,2,Jan,1
+2026-01-09,Others,Female,Egg(Medium),Wholesale,5000.0,5.0,25000.0,First Monie wallet,2,Jan,1
+2026-01-09,Joshua,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,2,Jan,1
+2026-01-09,Joshua,Male,Egg(Medium),Wholesale,5000.0,10.0,50000.0,First Monie wallet,2,Jan,1
+2026-01-09,Joy Omagwa,Female,Egg(Medium),Wholesale,4800.0,27.0,129600.0,First Monie wallet,2,Jan,1
+2026-01-09,Uchechi,Female,Egg(Big),Wholesale,5300.0,93.0,492900.0,First Monie wallet,2,Jan,1
+2026-01-09,Uchechi,Female,Egg(Medium),Wholesale,4800.0,20.0,96000.0,First Monie wallet,2,Jan,1
+2026-01-09,Michael,Male,Egg(Medium),Wholesale,5000.0,15.0,75000.0,First Monie wallet,2,Jan,1
+2026-01-10,Shola,Female,Egg(Medium),Wholesale,5000.0,4.0,20000.0,First Monie wallet,2,Jan,1
+2026-01-10,Walk-in,Female,Egg(Medium),Retail,5000.0,4.0,20000.0,First Monie wallet,2,Jan,1
+2026-01-10,Wigwe,Female,Egg(Medium),Wholesale,5000.0,5.0,25000.0,First Monie wallet,2,Jan,1
+2026-01-10,Walk-in,Female,Egg(Big),Retail,5300.0,1.0,5300.0,First Monie wallet,2,Jan,1
+2026-01-10,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,10.0,50000.0,First Bank,2,Jan,1
+2026-01-10,Ngozi,Female,Egg(Big),Wholesale,5300.0,91.0,482300.0,First Bank,2,Jan,1
+2026-01-11,Jackson,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Bank,2,Jan,1
+2026-01-12,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,3,Jan,1
+2026-01-12,Joy Omagwa,Female,Egg(Medium),Wholesale,5000.0,17.0,85000.0,First Monie wallet,3,Jan,1
+2026-01-12,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Bank,3,Jan,1
+2026-01-12,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,24.0,120000.0,First Bank,3,Jan,1
+2026-01-12,Beatrice Amadi Eze,Male,Egg(Medium),Wholesale,5000.0,15.0,75000.0,First Monie wallet,3,Jan,1
+2026-01-12,Joshua,Male,Egg(Big),Wholesale,5300.0,70.0,371000.0,First Monie wallet,3,Jan,1
+2026-01-12,Walk-in,Female,Egg(Big),Retail,5300.0,2.0,10600.0,First Monie wallet,3,Jan,1
+2026-01-13,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,35.0,175000.0,First Bank,3,Jan,1
+2026-01-13,Friday,Male,Egg(Big),Wholesale,5300.0,40.0,212000.0,First Monie wallet,3,Jan,1
+2026-01-13,Wigwe,Female,Pullet,Wholesale,3000.0,2.0,6000.0,First Monie wallet,3,Jan,1
+2026-01-13,Wigwe,Female,Egg(Medium),Wholesale,5000.0,7.0,35000.0,First Monie wallet,3,Jan,1
+2026-01-13,Anwuri,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,3,Jan,1
+2026-01-13,Beatrice Amadi Eze,Male,Egg(Medium),Wholesale,5000.0,5.0,25000.0,First Monie wallet,3,Jan,1
+2026-01-13,Beatrice Amadi Eze,Male,Egg(Big),Wholesale,5300.0,1.0,5300.0,First Monie wallet,3,Jan,1
+2026-01-13,Michael,Male,Egg(Medium),Wholesale,5000.0,3.0,15000.0,First Monie wallet,3,Jan,1
+2026-01-13,Walk-in,Female,Egg(Big),Retail,5300.0,2.0,10600.0,First Monie wallet,3,Jan,1
+2026-01-14,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,3,Jan,1
+2026-01-14,Joy Omagwa,Female,Egg(Medium),Wholesale,5000.0,27.0,135000.0,First Monie wallet,3,Jan,1
+2026-01-14,Uche Utochukwu,Female,Egg(Medium),Wholesale,5000.0,188.0,940000.0,First Monie wallet,3,Jan,1
+2026-01-16,Paul,Male,Egg(Big),Wholesale,5300.0,145.0,768500.0,First Bank,3,Jan,1
+2026-01-17,Jackson,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Bank,3,Jan,1
+2026-01-17,Ngozi,Female,Egg(Big),Wholesale,5300.0,50.0,265000.0,First Bank,3,Jan,1
+2026-01-17,Ngozi,Female,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Bank,3,Jan,1
+2026-01-18,Walk-in,Female,Egg(Medium),Retail,5000.0,5.0,25000.0,First Monie wallet,3,Jan,1
+2026-01-18,Walk-in,Female,Egg(Big),Retail,5300.0,2.0,10600.0,First Monie wallet,3,Jan,1
+2026-01-18,Jackson,Male,Egg(Big),Wholesale,5300.0,2.0,10600.0,First Bank,3,Jan,1
+2026-01-19,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,4,Jan,1
+2026-01-19,Joy Omagwa,Female,Egg(Medium),Wholesale,5000.0,18.0,90000.0,First Monie wallet,4,Jan,1
+2026-01-19,Beatrice Amadi Eze,Male,Egg(Medium),Wholesale,5000.0,30.0,150000.0,First Monie wallet,4,Jan,1
+2026-01-19,Beatrice Amadi Eze,Male,Egg(Big),Wholesale,5300.0,3.0,15900.0,First Monie wallet,4,Jan,1
+2026-01-19,Michael,Male,Egg(Medium),Wholesale,5000.0,6.5,32500.0,First Monie wallet,4,Jan,1
+2026-01-19,Walk-in,Female,Egg(Big),Retail,5300.0,3.0,15900.0,First Monie wallet,4,Jan,1
+2026-01-19,Walk-in,Female,Egg(Medium),Retail,5000.0,0.5,2500.0,First Monie wallet,4,Jan,1
+2026-01-19,Anwuri,Female,Egg(Big),Wholesale,5300.0,40.0,212000.0,First Monie wallet,4,Jan,1
+2026-01-19,Anwuri,Female,Egg(Medium),Wholesale,5000.0,1.0,5000.0,First Monie wallet,4,Jan,1
+2026-01-19,Joshua,Male,Egg(Big),Wholesale,5300.0,70.0,371000.0,First Bank,4,Jan,1
+2026-01-19,Joshua,Male,Egg(Medium),Wholesale,5000.0,5.0,25000.0,First Monie wallet,4,Jan,1
+2026-01-19,Joshua,Male,Egg(Medium),Wholesale,5000.0,1.0,5000.0,First Bank,4,Jan,1
+2026-01-19,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Bank,4,Jan,1
+2026-01-19,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,5.0,26500.0,First Bank,4,Jan,1
+2026-01-19,Joy Rukpokwu,Female,Pullet,Wholesale,3500.0,4.0,14000.0,First Bank,4,Jan,1
+2026-01-20,Shola,Female,Egg(Big),Wholesale,5300.0,4.0,21200.0,First Monie wallet,4,Jan,1
+2026-01-22,Uche Utochukwu,Female,Egg(Medium),Wholesale,5000.0,184.0,920000.0,First Monie wallet,4,Jan,1
+2026-01-22,Paul,Male,Egg(Big),Wholesale,5300.0,150.0,795000.0,First Bank,4,Jan,1
+2026-01-22,Jackson,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Bank,4,Jan,1
+2026-01-23,Uchechi,Female,Egg(Big),Wholesale,5300.0,87.0,461100.0,First Monie wallet,4,Jan,1
+2026-01-23,Uchechi,Female,Egg(Medium),Wholesale,5000.0,13.0,65000.0,First Monie wallet,4,Jan,1
+2026-01-24,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,4,Jan,1
+2026-01-24,Ngozi,Female,Egg(Big),Wholesale,5300.0,70.0,371000.0,First Bank,4,Jan,1
+2026-01-24,Ngozi,Female,Egg(Medium),Wholesale,5000.0,30.0,150000.0,First Bank,4,Jan,1
+2026-01-25,Wigwe,Female,Egg(Medium),Wholesale,5000.0,5.0,25000.0,First Monie wallet,4,Jan,1
+2026-01-25,Wigwe,Female,Pullet,Wholesale,3000.0,4.0,12000.0,First Monie wallet,4,Jan,1
+2026-01-26,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,5,Jan,1
+2026-01-26,Joy Omagwa,Female,Egg(Medium),Wholesale,5000.0,17.0,85000.0,First Monie wallet,5,Jan,1
+2026-01-26,Calistus,Male,Egg(Big),Wholesale,5300.0,70.0,371000.0,First Monie wallet,5,Jan,1
+2026-01-26,Calistus,Male,Egg(Medium),Wholesale,5000.0,30.0,150000.0,First Monie wallet,5,Jan,1
+2026-01-26,Michael,Male,Egg(Medium),Wholesale,5000.0,6.0,30000.0,First Monie wallet,5,Jan,1
+2026-01-26,Walk-in,Female,Egg(Medium),Retail,5000.0,3.0,15000.0,First Monie wallet,5,Jan,1
+2026-01-26,Anwuri,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,5,Jan,1
+2026-01-26,Anwuri,Female,Egg(Medium),Wholesale,5000.0,21.0,105000.0,First Monie wallet,5,Jan,1
+2026-01-26,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Bank,5,Jan,1
+2026-01-26,Joy Rukpokwu,Female,Pullet,Wholesale,3000.0,2.0,6000.0,First Bank,5,Jan,1
+2026-01-26,Friday,Male,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,5,Jan,1
+2026-01-26,Friday,Male,Egg(Medium),Wholesale,5000.0,10.0,50000.0,First Monie wallet,5,Jan,1
+2026-01-26,Joshua,Male,Egg(Medium),Wholesale,5000.0,60.0,300000.0,First Monie wallet,5,Jan,1
+2026-01-26,Joshua,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,5,Jan,1
+2026-01-26,Walk-in,Male,Manure,Retail,600.0,20.0,12000.0,First Monie wallet,5,Jan,1
+2026-01-27,Joshua,Male,Egg(Big),Wholesale,5300.0,37.0,196100.0,First Monie wallet,5,Jan,1
+2026-01-27,Beatrice Amadi Eze,Male,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Monie wallet,5,Jan,1
+2026-01-28,Jackson,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Bank,5,Jan,1
+2026-01-28,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,5,Jan,1
+2026-01-29,Paul,Male,Egg(Big),Wholesale,5300.0,135.0,715500.0,First Bank,5,Jan,1
+2026-01-30,Wigwe,Female,Pullet,Wholesale,3000.0,2.0,6000.0,First Monie wallet,5,Jan,1
+2026-01-30,Wigwe,Female,Egg(Medium),Wholesale,5000.0,2.0,10000.0,First Monie wallet,5,Jan,1
+2026-01-30,Walk-in,Female,Egg(Big),Retail,5300.0,2.0,10600.0,First Monie wallet,5,Jan,1
+2026-01-30,Walk-in,Male,Egg(Big),Retail,5300.0,1.0,5300.0,First Monie wallet,5,Jan,1
+2026-01-30,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,5,Jan,1
+2026-01-31,Uche Utochukwu,Female,Egg(Medium),Wholesale,5000.0,190.0,950000.0,First Monie wallet,5,Jan,1
+2026-01-31,Ngozi,Female,Egg(Medium),Wholesale,5000.0,53.0,265000.0,First Bank,5,Jan,1
+2026-01-31,Ngozi,Female,Egg(Big),Wholesale,5300.0,63.0,333900.0,First Bank,5,Jan,1
+2026-02-01,Walk-in,Male,Egg(Big),Retail,5300.0,1.0,5300.0,First Monie wallet,5,Feb,2
+2026-02-01,Walk-in,Female,Manure,Retail,600.0,20.0,12000.0,First Monie wallet,5,Feb,2
+2026-02-02,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,28.0,148400.0,First Monie wallet,6,Feb,2
+2026-02-02,Beatrice Amadi Eze,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Monie wallet,6,Feb,2
+2026-02-02,Wigwe,Female,Egg(Big),Wholesale,5300.0,2.0,10600.0,First Monie wallet,6,Feb,2
+2026-02-02,Wigwe,Female,Pullet,Wholesale,3000.0,2.0,6000.0,First Monie wallet,6,Feb,2
+2026-02-02,Onyi,Female,Egg(Big),Wholesale,5300.0,80.0,424000.0,First Bank,6,Feb,2
+2026-02-02,Walk-in,Female,Egg(Big),Retail,5300.0,1.0,5300.0,First Monie wallet,6,Feb,2
+2026-02-02,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,50.0,265000.0,First Bank,6,Feb,2
+2026-02-02,Anita,Female,Egg(Big),Wholesale,5300.0,25.0,132500.0,First Bank,6,Feb,2
+2026-02-02,Uchechi,Female,Egg(Big),Wholesale,5300.0,7.0,37100.0,First Monie wallet,6,Feb,2
+2026-02-02,Uchechi,Female,Egg(Small),Wholesale,4500.0,9.0,40500.0,First Monie wallet,6,Feb,2
+2026-02-03,Walk-in,Female,Egg(Big),Retail,5300.0,1.0,5300.0,First Monie wallet,6,Feb,2
+2026-02-03,Walk-in,Female,Egg(Big),Retail,5300.0,2.0,10600.0,First Monie wallet,6,Feb,2
+2026-02-03,Shola,Female,Egg(Big),Wholesale,5300.0,4.0,21200.0,First Monie wallet,6,Feb,2
+2026-02-03,Walk-in,Male,Egg(Big),Retail,5500.0,3.0,16500.0,First Monie wallet,6,Feb,2
+2026-02-03,Walk-in,Female,Egg(Big),Retail,5500.0,2.0,11000.0,First Monie wallet,6,Feb,2
+2026-02-03,Walk-in,Female,Egg(Big),Retail,5500.0,2.0,11000.0,First Monie wallet,6,Feb,2
+2026-02-04,Jackson,Male,Egg(Big),Wholesale,5300.0,13.0,68900.0,First Bank,6,Feb,2
+2026-02-04,Uchechi,Female,Egg(Big),Wholesale,5300.0,25.0,132500.0,First Monie wallet,6,Feb,2
+2026-02-04,Uchechi,Female,Egg(Small),Wholesale,4500.0,5.0,22500.0,First Monie wallet,6,Feb,2
+2026-02-04,Joshua,Male,Egg(Big),Wholesale,5300.0,50.0,265000.0,First Monie wallet,6,Feb,2
+2026-02-04,Eze,Male,Egg(Big),Wholesale,5300.0,5.0,26500.0,First Monie wallet,6,Feb,2
+2026-02-05,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Bank,6,Feb,2
+2026-02-05,Paul,Male,Egg(Big),Wholesale,5300.0,140.0,742000.0,First Bank,6,Feb,2
+2026-02-05,Shola,Female,Egg(Big),Wholesale,5500.0,4.0,22000.0,First Monie wallet,6,Feb,2
+2026-02-06,Uchechi,Female,Egg(Big),Wholesale,5300.0,80.0,424000.0,First Monie wallet,6,Feb,2
+2026-02-06,Walk-in,Female,Egg(Big),Retail,5500.0,1.0,5500.0,First Monie wallet,6,Feb,2
+2026-02-06,Walk-in,Female,Egg(Small),Retail,4000.0,2.0,8000.0,First Monie wallet,6,Feb,2
+2026-02-06,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,6,Feb,2
+2026-02-07,Uche Utochukwu,Female,Egg(Big),Wholesale,5300.0,170.0,901000.0,First Monie wallet,6,Feb,2
+2026-02-08,Ngozi,Female,Egg(Big),Wholesale,5300.0,78.0,413400.0,First Bank,6,Feb,2
+2026-02-08,Uchechi,Female,Egg(Small),Wholesale,4500.0,14.0,63000.0,First Monie wallet,6,Feb,2
+2026-02-09,Eze,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,7,Feb,2
+2026-02-09,Shola,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,7,Feb,2
+2026-02-09,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,3.0,16500.0,First Monie wallet,7,Feb,2
+2026-02-09,Friday,Male,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,7,Feb,2
+2026-02-09,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Bank,7,Feb,2
+2026-02-10,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,28.0,148400.0,First Monie wallet,7,Feb,2
+2026-02-11,Wigwe,Female,Egg(Big),Wholesale,5500.0,1.0,5500.0,First Monie wallet,7,Feb,2
+2026-02-11,Wigwe,Female,Egg(Small),Wholesale,4000.0,4.0,16000.0,First Monie wallet,7,Feb,2
+2026-02-11,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,7,Feb,2
+2026-02-12,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,7,Feb,2
+2026-02-12,Walk-in,Female,Egg(Big),Retail,5500.0,4.0,22000.0,First Monie wallet,7,Feb,2
+2026-02-12,Joshua,Male,Egg(Big),Wholesale,5300.0,50.0,265000.0,First Monie wallet,7,Feb,2
+2026-02-12,Paul,Male,Egg(Big),Wholesale,5300.0,140.0,742000.0,First Bank,7,Feb,2
+2026-02-12,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,7,Feb,2
+2026-02-14,Uche Utochukwu,Female,Egg(Big),Wholesale,5300.0,200.0,1060000.0,First Monie wallet,7,Feb,2
+2026-02-15,Ngozi,Female,Egg(Big),Wholesale,5300.0,103.0,545900.0,First Bank,7,Feb,2
+2026-02-16,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,5.0,26500.0,First Bank,8,Feb,2
+2026-02-16,Joy Rukpokwu,Female,Egg(Small),Wholesale,4000.0,15.0,60000.0,First Bank,8,Feb,2
+2026-02-16,Joy Rukpokwu,Female,Pullet,Wholesale,3500.0,3.0,10500.0,First Bank,8,Feb,2
+2026-02-16,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,8,Feb,2
+2026-02-16,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,8,Feb,2
+2026-02-16,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,8,Feb,2
+2026-02-16,Anwuri,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,8,Feb,2
+2026-02-16,Onyi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,8,Feb,2
+2026-02-17,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,8,Feb,2
+2026-02-17,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,8,Feb,2
+2026-02-17,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,3.0,16500.0,First Monie wallet,8,Feb,2
+2026-02-17,Walk-in,Male,Manure,Retail,500.0,44.0,22000.0,First Monie wallet,8,Feb,2
+2026-02-17,Friday,Male,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,8,Feb,2
+2026-02-17,Eze,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,8,Feb,2
+2026-02-18,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,8,Feb,2
+2026-02-18,Jackson,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Bank,8,Feb,2
+2026-02-19,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,8,Feb,2
+2026-02-19,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,8,Feb,2
+2026-02-19,Shola,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,8,Feb,2
+2026-02-19,Paul,Male,Egg(Big),Wholesale,5300.0,150.0,795000.0,First Bank,8,Feb,2
+2026-02-20,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,8,Feb,2
+2026-02-20,Uchechi,Female,Egg(Small),Wholesale,4000.0,10.0,40000.0,First Monie wallet,8,Feb,2
+2026-02-20,Walk-in,Female,Egg(Big),Retail,5500.0,1.0,5500.0,First Monie wallet,8,Feb,2
+2026-02-21,Wigwe,Female,Pullet,Wholesale,3500.0,3.0,10500.0,First Monie wallet,8,Feb,2
+2026-02-21,Wigwe,Female,Egg(Small),Wholesale,4000.0,2.0,8000.0,First Monie wallet,8,Feb,2
+2026-02-23,Uche Utochukwu,Female,Egg(Big),Wholesale,5300.0,200.0,1060000.0,First Monie wallet,9,Feb,2
+2026-02-23,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,10.0,55000.0,First Monie wallet,9,Feb,2
+2026-02-23,Ngozi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Bank,9,Feb,2
+2026-02-23,Jackson,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Monie wallet,9,Feb,2
+2026-02-23,Eze,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Monie wallet,9,Feb,2
+2026-02-24,Anwuri,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,9,Feb,2
+2026-02-24,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,27.0,143100.0,First Monie wallet,9,Feb,2
+2026-02-24,Anita,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Bank,9,Feb,2
+2026-02-24,Walk-in,Male,Sack,Retail,70.0,740.0,51800.0,First Monie wallet,9,Feb,2
+2026-02-25,Joshua,Male,Egg(Big),Wholesale,5300.0,70.0,371000.0,First Monie wallet,9,Feb,2
+2026-02-25,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,12.0,66000.0,First Monie wallet,9,Feb,2
+2026-02-26,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,9,Feb,2
+2026-02-26,Paul,Male,Egg(Big),Wholesale,5300.0,160.0,848000.0,First Bank,9,Feb,2
+2026-02-26,Wigwe,Female,Pullet,Wholesale,3000.0,3.0,9000.0,First Monie wallet,9,Feb,2
+2026-02-27,Anita,Female,Egg(Big),Wholesale,5300.0,2.0,10600.0,First Bank,9,Feb,2
+2026-02-27,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,9,Feb,2
+2026-02-27,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,9,Feb,2
+2026-02-27,Uchechi,Female,Egg(Small),Wholesale,4500.0,12.0,54000.0,First Monie wallet,9,Feb,2
+2026-02-27,Uchechi,Female,Pullet,Wholesale,3000.0,13.0,39000.0,First Monie wallet,9,Feb,2
+2026-02-28,Jackson,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Bank,9,Feb,2
+2026-02-28,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,25.0,132500.0,First Monie wallet,9,Feb,2
+2026-02-28,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,10.0,55000.0,First Monie wallet,9,Feb,2
+2026-03-01,Ngozi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Bank,9,Mar,3
+2026-03-02,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,10,Mar,3
+2026-03-02,Anwuri,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,10,Mar,3
+2026-03-02,Shola,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,10,Mar,3
+2026-03-02,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,10,Mar,3
+2026-03-02,Eze,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,10,Mar,3
+2026-03-02,Onyi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,10,Mar,3
+2026-03-02,Uchechi,Female,Egg(Big),Wholesale,5300.0,1.0,5300.0,First Monie wallet,10,Mar,3
+2026-03-02,Uchechi,Female,Egg(Small),Wholesale,4000.0,10.0,40000.0,First Monie wallet,10,Mar,3
+2026-03-02,Uchechi,Female,Pullet,Wholesale,3000.0,8.0,24000.0,First Monie wallet,10,Mar,3
+2026-03-02,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,10,Mar,3
+2026-03-02,Walk-in,Male,Manure,Retail,600.0,50.0,30000.0,First Monie wallet,10,Mar,3
+2026-03-03,Jackson,Male,Egg(Big),Wholesale,5300.0,6.0,31800.0,First Monie wallet,10,Mar,3
+2026-03-03,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,25.0,132500.0,First Monie wallet,10,Mar,3
+2026-03-03,Friday,Male,Egg(Big),Wholesale,5300.0,35.0,185500.0,First Monie wallet,10,Mar,3
+2026-03-03,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,10.0,55000.0,First Monie wallet,10,Mar,3
+2026-03-04,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,10,Mar,3
+2026-03-05,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,10,Mar,3
+2026-03-05,Uchechi,Female,Pullet,Wholesale,3000.0,4.0,12000.0,First Monie wallet,10,Mar,3
+2026-03-05,Paul,Male,Egg(Big),Wholesale,5300.0,160.0,848000.0,First Bank,10,Mar,3
+2026-03-06,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,10,Mar,3
+2026-03-06,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,7.0,38500.0,First Monie wallet,10,Mar,3
+2026-03-06,Jackson,Male,Egg(Big),Wholesale,5300.0,12.0,63600.0,First Bank,10,Mar,3
+2026-03-06,Walk-in,Female,Pullet,Retail,3000.0,10.0,30000.0,First Monie wallet,10,Mar,3
+2026-03-06,Calistus,Male,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,10,Mar,3
+2026-03-06,Calistus,Male,Egg(Small),Wholesale,4000.0,10.0,40000.0,First Monie wallet,10,Mar,3
+2026-03-06,Calistus,Male,Pullet,Wholesale,3000.0,6.0,18000.0,First Monie wallet,10,Mar,3
+2026-03-07,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,10,Mar,3
+2026-03-08,Ngozi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Bank,10,Mar,3
+2026-03-08,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,10,Mar,3
+2026-03-09,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,11,Mar,3
+2026-03-09,Shola,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,11,Mar,3
+2026-03-09,Eze,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Monie wallet,11,Mar,3
+2026-03-09,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,11,Mar,3
+2026-03-10,Anita,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Bank,11,Mar,3
+2026-03-10,Uche Utochukwu,Female,Egg(Big),Wholesale,5300.0,200.0,1060000.0,First Monie wallet,11,Mar,3
+2026-03-10,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,11,Mar,3
+2026-03-10,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,10.0,55000.0,First Monie wallet,11,Mar,3
+2026-03-11,Wigwe,Female,Egg(Small),Wholesale,4000.0,3.0,12000.0,First Monie wallet,11,Mar,3
+2026-03-11,Wigwe,Female,Pullet,Wholesale,3000.0,1.0,3000.0,First Monie wallet,11,Mar,3
+2026-03-11,Joy Rukpokwu,Female,Pullet,Wholesale,3500.0,32.0,112000.0,First Monie wallet,11,Mar,3
+2026-03-11,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,11,Mar,3
+2026-03-11,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,11,Mar,3
+2026-03-11,Anwuri,Female,Egg(Big),Wholesale,5300.0,40.0,212000.0,First Monie wallet,11,Mar,3
+2026-03-11,Uchechi,Female,Pullet,Wholesale,3500.0,11.0,38500.0,First Monie wallet,11,Mar,3
+2026-03-11,Uchechi,Female,Egg(Small),Wholesale,4000.0,8.0,32000.0,First Monie wallet,11,Mar,3
+2026-03-11,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,11,Mar,3
+2026-03-12,Paul,Male,Egg(Big),Wholesale,5300.0,160.0,848000.0,First Bank,11,Mar,3
+2026-03-13,Eze,Male,Egg(Big),Wholesale,5300.0,7.0,37100.0,First Monie wallet,11,Mar,3
+2026-03-13,Jackson,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Monie wallet,11,Mar,3
+2026-03-13,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,11,Mar,3
+2026-03-13,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,11,Mar,3
+2026-03-13,Uchechi,Female,Pullet,Wholesale,3500.0,20.0,70000.0,First Monie wallet,11,Mar,3
+2026-03-14,Michael,Male,Pullet,Wholesale,3500.0,3.0,10500.0,First Monie wallet,11,Mar,3
+2026-03-14,Michael,Male,Egg(Big),Wholesale,5300.0,5.0,26500.0,First Monie wallet,11,Mar,3
+2026-03-15,Ngozi,Female,Egg(Big),Wholesale,5300.0,109.0,577700.0,First Bank,11,Mar,3
+2026-03-16,Wigwe,Female,Egg(Small),Wholesale,4000.0,2.5,10000.0,First Monie wallet,12,Mar,3
+2026-03-16,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,12,Mar,3
+2026-03-16,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,6.0,33000.0,First Monie wallet,12,Mar,3
+2026-03-16,Eze,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,12,Mar,3
+2026-03-16,Marshall,Male,Egg(Big),Wholesale,5300.0,15.0,79500.0,First Monie wallet,12,Mar,3
+2026-03-16,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,12,Mar,3
+2026-03-16,Joy Rukpokwu,Female,Pullet,Wholesale,3500.0,30.0,105000.0,First Monie wallet,12,Mar,3
+2026-03-16,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,15.0,82500.0,First Monie wallet,12,Mar,3
+2026-03-16,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,12,Mar,3
+2026-03-16,Joshua,Male,Egg(Big),Wholesale,5300.0,102.0,540600.0,First Monie wallet,12,Mar,3
+2026-03-16,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,12,Mar,3
+2026-03-17,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,12,Mar,3
+2026-03-17,Jackson,Male,Egg(Big),Wholesale,5300.0,6.0,31800.0,First Bank,12,Mar,3
+2026-03-18,Onyi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Bank,12,Mar,3
+2026-03-18,Michael,Male,Egg(Small),Wholesale,4000.0,10.0,40000.0,First Monie wallet,12,Mar,3
+2026-03-18,Uchechi,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,12,Mar,3
+2026-03-18,Uchechi,Female,Pullet,Wholesale,3500.0,46.0,161000.0,First Monie wallet,12,Mar,3
+2026-03-19,Shola,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,12,Mar,3
+2026-03-19,Anwuri,Female,Egg(Big),Wholesale,5300.0,30.0,159000.0,First Monie wallet,12,Mar,3
+2026-03-19,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,12,Mar,3
+2026-03-19,Joy Rukpokwu,Female,Pullet,Wholesale,3500.0,20.0,70000.0,First Monie wallet,12,Mar,3
+2026-03-19,Paul,Male,Egg(Big),Wholesale,5300.0,160.0,848000.0,First Bank,12,Mar,3
+2026-03-19,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,12,Mar,3
+2026-03-20,Wigwe,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,12,Mar,3
+2026-03-20,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,12,Mar,3
+2026-03-20,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,12,Mar,3
+2026-03-20,Uchechi,Female,Pullet,Wholesale,3500.0,25.0,87500.0,First Monie wallet,12,Mar,3
+2026-03-21,Ngozi,Female,Egg(Big),Wholesale,5300.0,103.0,545900.0,First Bank,12,Mar,3
+2026-03-21,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,12,Mar,3
+2026-03-22,Uchechi,Female,Pullet,Wholesale,3500.0,50.0,175000.0,First Monie wallet,12,Mar,3
+2026-03-23,Michael,Male,Pullet,Wholesale,3500.0,8.0,28000.0,First Monie wallet,13,Mar,3
+2026-03-23,Michael,Male,Egg(Big),Wholesale,5300.0,2.0,10600.0,First Monie wallet,13,Mar,3
+2026-03-23,Uche Utochukwu,Female,Egg(Big),Wholesale,5300.0,200.0,1060000.0,First Monie wallet,13,Mar,3
+2026-03-23,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,13,Mar,3
+2026-03-24,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,13,Mar,3
+2026-03-24,Eze,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,13,Mar,3
+2026-03-24,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,33.0,174900.0,First Monie wallet,13,Mar,3
+2026-03-24,Joy Rukpokwu,Female,Pullet,Wholesale,3500.0,30.0,105000.0,First Monie wallet,13,Mar,3
+2026-03-25,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,15.0,82500.0,First Monie wallet,13,Mar,3
+2026-03-25,Uchechi,Female,Pullet,Wholesale,3500.0,60.0,210000.0,First Monie wallet,13,Mar,3
+2026-03-26,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,13,Mar,3
+2026-03-26,Walk-in,Male,Egg(Small),Retail,4500.0,1.0,4500.0,First Monie wallet,13,Mar,3
+2026-03-26,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,3.0,16500.0,First Monie wallet,13,Mar,3
+2026-03-26,Anwuri,Female,Egg(Big),Wholesale,5300.0,40.0,212000.0,First Monie wallet,13,Mar,3
+2026-03-26,Marshall,Male,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,13,Mar,3
+2026-03-26,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,13,Mar,3
+2026-03-26,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,10.0,55000.0,First Monie wallet,13,Mar,3
+2026-03-26,Paul,Male,Egg(Big),Wholesale,5300.0,170.0,901000.0,First Bank,13,Mar,3
+2026-03-26,Michael,Male,Egg(Small),Wholesale,4000.0,14.0,56000.0,First Monie wallet,13,Mar,3
+2026-03-27,Jackson,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,13,Mar,3
+2026-03-27,Joy Rukpokwu,Female,Egg(Small),Wholesale,4000.0,40.0,160000.0,First Monie wallet,13,Mar,3
+2026-03-27,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,5.0,26500.0,First Monie wallet,13,Mar,3
+2026-03-27,Uchechi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,13,Mar,3
+2026-03-27,Uchechi,Female,Egg(Small),Wholesale,4000.0,40.0,160000.0,First Monie wallet,13,Mar,3
+2026-03-27,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,13,Mar,3
+2026-03-28,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,4.0,22000.0,First Monie wallet,13,Mar,3
+2026-03-29,Ngozi,Female,Egg(Big),Wholesale,5300.0,107.0,567100.0,First Bank,13,Mar,3
+2026-03-29,Uchechi,Female,Egg(Small),Wholesale,4000.0,80.0,320000.0,First Monie wallet,13,Mar,3
+2026-03-30,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,33.0,174900.0,First Monie wallet,14,Mar,3
+2026-03-30,Michael,Male,Egg(Small),Wholesale,4000.0,8.0,32000.0,First Monie wallet,14,Mar,3
+2026-03-30,Eze,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,14,Mar,3
+2026-03-30,Marshall,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,14,Mar,3
+2026-03-30,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,16.0,88000.0,First Monie wallet,14,Mar,3
+2026-03-30,Joshua,Male,Egg(Big),Wholesale,5300.0,9.0,47700.0,First Monie wallet,14,Mar,3
+2026-03-30,Onyi,Female,Egg(Big),Wholesale,5300.0,100.0,530000.0,First Monie wallet,14,Mar,3
+2026-03-30,Joy Rukpokwu,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,14,Mar,3
+2026-03-30,Joy Rukpokwu,Female,Egg(Small),Wholesale,4000.0,40.0,160000.0,First Monie wallet,14,Mar,3
+2026-03-31,Michael,Male,Egg(Big),Wholesale,5300.0,3.0,15900.0,First Monie wallet,14,Mar,3
+2026-03-31,Michael,Male,Egg(Small),Wholesale,4000.0,6.0,24000.0,First Monie wallet,14,Mar,3
+2026-03-31,Michael,Male,Pullet,Wholesale,3500.0,1.0,3500.0,First Monie wallet,14,Mar,3
+2026-04-01,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,14,Apr,4
+2026-04-01,Anwuri,Female,Egg(Big),Wholesale,5300.0,40.0,212000.0,First Monie wallet,14,Apr,4
+2026-04-01,Walk-in,Female,Egg(Big) Retail,Retail,5500.0,10.0,55000.0,First Monie wallet,14,Apr,4
+2026-04-01,Shola,Female,Egg(Big) Retail,Retail,5500.0,6.0,33000.0,First Monie wallet,14,Apr,4
+2026-04-01,Joy Orji,Female,Egg(Big),Wholesale,5300.0,120.0,636000.0,First Monie wallet,14,Apr,4
+2026-04-01,Uchechi,Female,Egg(Small),Wholesale,4000.0,75.0,300000.0,First Monie wallet,14,Apr,4
+2026-04-02,Paul,Male,Egg(Big),Wholesale,5300.0,170.0,901000.0,First Bank,14,Apr,4
+2026-04-03,Uchechi,Female,Egg(Big),Wholesale,5300.0,60.0,318000.0,First Monie wallet,14,Apr,4
+2026-04-03,Uchechi,Female,Egg(Small),Wholesale,4000.0,100.0,400000.0,First Monie wallet,14,Apr,4
+2026-04-04,Michael,Male,Egg(Small),Wholesale,4000.0,8.0,32000.0,First Monie wallet,14,Apr,4
+2026-04-04,Marshall,Male,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,14,Apr,4
+2026-04-04,Joy Rukpokwu,Female,Egg(Small),Wholesale,4000.0,65.0,260000.0,First Monie wallet,14,Apr,4
+2026-04-04,Oze,Male,Egg(Small),Wholesale,4500.0,5.0,22500.0,First Monie wallet,14,Apr,4
+2026-04-05,Ngozi,Female,Egg(Big),Wholesale,5300.0,115.0,609500.0,First Bank,14,Apr,4
+2026-04-06,Walk-in,Male,Egg(Small),Retail,4500.0,1.0,4500.0,First Monie wallet,15,Apr,4
+2026-04-07,Michael,Male,Egg(Small),Wholesale,4500.0,17.0,76500.0,First Monie wallet,15,Apr,4
+2026-04-07,Uche Utochukwu,Female,Egg(Small),Wholesale,4500.0,90.0,405000.0,First Monie wallet,15,Apr,4
+2026-04-07,Uche Utochukwu,Female,Egg(Big),Wholesale,5300.0,110.0,583000.0,First Monie wallet,15,Apr,4
+2026-04-08,Eze,Male,Egg(Small),Wholesale,4500.0,20.0,90000.0,First Monie wallet,15,Apr,4
+2026-04-08,Friday,Male,Egg(Small),Wholesale,4500.0,20.0,90000.0,First Monie wallet,15,Apr,4
+2026-04-08,Wigwe,Female,Egg(Big) Retail,Retail,5500.0,3.0,16500.0,First Monie wallet,15,Apr,4
+2026-04-08,Oze,Male,Egg(Small),Wholesale,4500.0,10.0,45000.0,First Monie wallet,15,Apr,4
+2026-04-09,Marshall,Male,Egg(Small),Wholesale,4500.0,10.0,45000.0,First Monie wallet,15,Apr,4
+2026-04-09,Marshall,Male,Egg(Big),Wholesale,5300.0,3.0,15900.0,First Monie wallet,15,Apr,4
+2026-04-09,Walk-in,Male,Egg(Small),Retail,4500.0,1.0,4500.0,First Monie wallet,15,Apr,4
+2026-04-09,Shola,Female,Egg(Big) Retail,Retail,5500.0,5.0,27500.0,First Monie wallet,15,Apr,4
+2026-04-09,Joy Omagwa,Female,Egg(Small),Wholesale,4500.0,23.0,103500.0,First Monie wallet,15,Apr,4
+2026-04-09,Joy Omagwa,Female,Egg(Big),Wholesale,5300.0,10.0,53000.0,First Monie wallet,15,Apr,4
+2026-04-09,Anwuri,Female,Egg(Small),Wholesale,4500.0,22.0,99000.0,First Monie wallet,15,Apr,4
+2026-04-09,Anwuri,Female,Egg(Big),Wholesale,5300.0,20.0,106000.0,First Monie wallet,15,Apr,4
+2026-04-09,Paul,Male,Egg(Big),Wholesale,5300.0,113.0,598900.0,First Bank,15,Apr,4
+2026-04-09,Paul,Male,Egg(Small),Wholesale,4500.0,57.0,256500.0,First Bank,15,Apr,4
+2026-04-10,Uchechi,Female,Egg(Big),Wholesale,5300.0,57.0,302100.0,First Monie wallet,15,Apr,4
+2026-04-10,Uchechi,Female,Egg(Small),Wholesale,4500.0,50.0,225000.0,First Monie wallet,15,Apr,4
+2026-04-10,Joy Rukpokwu,Female,Egg(Small),Wholesale,4500.0,40.0,180000.0,First Monie wallet,15,Apr,4
+2026-04-11,Ngozi,Female,Egg(Big),Wholesale,5300.0,51.0,270300.0,First Bank,15,Apr,4
+2026-04-11,Ngozi,Female,Egg(Small),Wholesale,4500.0,60.0,270000.0,First Bank,15,Apr,4
+2026-04-11,Wigwe,Female,Egg(Big) Retail,Retail,5500.0,2.0,11000.0,First Monie wallet,15,Apr,4
+2026-04-11,Walk-in,Male,Egg(Big) Retail,Retail,5500.0,1.0,5500.0,First Monie wallet,15,Apr,4
+2026-04-11,Walk-in,Female,Egg(Small),Retail,4500.0,2.0,9000.0,First Monie wallet,15,Apr,4
+2026-04-13,Uchechi,Female,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Monie wallet,16,Apr,4
+2026-04-13,Uchechi,Female,Egg(Medium),Wholesale,5000.0,50.0,250000.0,First Monie wallet,16,Apr,4
+2026-04-13,Jackson,Male,Egg(Big),Wholesale,5400.0,4.0,21600.0,First Bank,16,Apr,4
+2026-04-14,Eze,Male,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Monie wallet,16,Apr,4
+2026-04-14,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,46.0,230000.0,First Monie wallet,16,Apr,4
+2026-04-14,Oze,Male,Egg(Medium),Wholesale,5000.0,10.0,50000.0,First Monie wallet,16,Apr,4
+2026-04-14,Onyi,Female,Egg(Big),Wholesale,5400.0,100.0,540000.0,First Monie wallet,16,Apr,4
+2026-04-15,Marshall,Male,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Monie wallet,16,Apr,4
+2026-04-16,Walk-in,Male,Egg(Medium),Retail,5000.0,1.0,5000.0,First Monie wallet,16,Apr,4
+2026-04-16,Marshall,Male,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Monie wallet,16,Apr,4
+2026-04-16,Shola,Female,Egg(Big) Retail,Retail,5600.0,5.0,28000.0,First Monie wallet,16,Apr,4
+2026-04-16,Uchechi,Female,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Monie wallet,16,Apr,4
+2026-04-16,Uchechi,Female,Egg(Medium),Wholesale,5000.0,70.0,350000.0,First Monie wallet,16,Apr,4
+2026-04-16,Paul,Male,Egg(Big),Wholesale,5400.0,120.0,648000.0,First Bank,16,Apr,4
+2026-04-16,Paul,Male,Egg(Medium),Wholesale,5000.0,60.0,300000.0,First Bank,16,Apr,4
+2026-04-17,Walk-in,Male,Egg(Medium),Retail,5000.0,2.0,10000.0,First Monie wallet,16,Apr,4
+2026-04-17,Michael,Female,Egg(Medium),Wholesale,5000.0,6.0,30000.0,First Monie wallet,16,Apr,4
+2026-04-18,Marshall,Male,Egg(Medium),Wholesale,5000.0,25.0,125000.0,First Monie wallet,16,Apr,4
+2026-04-18,Michael,Male,Egg(Big),Wholesale,5400.0,1.0,5400.0,First Monie wallet,16,Apr,4
+2026-04-18,Michael,Male,Egg(Medium),Wholesale,5000.0,3.0,15000.0,First Monie wallet,16,Apr,4
+2026-04-18,Joy Omagwa,Female,Egg(Big),Wholesale,5400.0,20.0,108000.0,First Monie wallet,16,Apr,4
+2026-04-18,Joy Omagwa,Female,Egg(Medium),Wholesale,5000.0,13.0,65000.0,First Monie wallet,16,Apr,4
+2026-04-19,Ngozi,Female,Egg(Medium),Wholesale,5000.0,60.0,300000.0,First Bank,16,Apr,4
+2026-04-19,Ngozi,Female,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Bank,16,Apr,4
+2026-04-20,Anwuri,Female,Egg(Big),Wholesale,5400.0,20.0,108000.0,First Monie wallet,17,Apr,4
+2026-04-20,Anwuri,Female,Egg(Medium),Wholesale,5000.0,31.0,155000.0,First Monie wallet,17,Apr,4
+2026-04-20,Friday,Male,Egg(Big),Wholesale,5400.0,15.0,81000.0,First Monie wallet,17,Apr,4
+2026-04-20,Marshall,Male,Egg(Medium),Wholesale,5000.0,15.0,75000.0,First Monie wallet,17,Apr,4
+2026-04-21,Uche Utochukwu,Female,Egg(Medium),Wholesale,5000.0,90.0,450000.0,First Monie wallet,17,Apr,4
+2026-04-21,Uche Utochukwu,Female,Egg(Big),Wholesale,5400.0,130.0,702000.0,First Monie wallet,17,Apr,4
+2026-04-21,Eze,Male,Egg(Medium),Wholesale,5000.0,18.0,90000.0,First Monie wallet,17,Apr,4
+2026-04-21,Joy Orji,Female,Egg(Medium),Wholesale,5000.0,30.0,150000.0,First Monie wallet,17,Apr,4
+2026-04-21,Joy Orji,Female,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Monie wallet,17,Apr,4
+2026-04-22,Walk-in,Female,Egg(Big) Retail,Retail,5600.0,1.0,5600.0,First Monie wallet,17,Apr,4
+2026-04-22,Walk-in,Male,Egg(Medium),Retail,5000.0,1.0,5000.0,First Monie wallet,17,Apr,4
+2026-04-22,Onyi,Female,Egg(Big),Wholesale,5400.0,100.0,540000.0,First Monie wallet,17,Apr,4
+2026-04-22,Walk-in,Male,Sack,Retail,70.0,157.0,10990.0,First Monie wallet,17,Apr,4
+2026-04-23,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Monie wallet,17,Apr,4
+2026-04-23,Paul,Male,Egg(Medium),Wholesale,5000.0,70.0,350000.0,First Bank,17,Apr,4
+2026-04-23,Paul,Male,Egg(Big),Wholesale,5400.0,120.0,648000.0,First Bank,17,Apr,4
+2026-04-23,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,2.0,11200.0,First Monie wallet,17,Apr,4
+2026-04-24,Shola,Female,Egg(Medium),Wholesale,5200.0,4.0,20800.0,First Monie wallet,17,Apr,4
+2026-04-24,Walk-in,Female,Egg(Medium),Retail,5000.0,3.0,15000.0,First Monie wallet,17,Apr,4
+2026-04-24,Oze,Male,Egg(Medium),Wholesale,5000.0,10.0,50000.0,First Monie wallet,17,Apr,4
+2026-04-24,Uchechi,Female,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Monie wallet,17,Apr,4
+2026-04-24,Uchechi,Female,Egg(Medium),Wholesale,5000.0,79.0,395000.0,First Monie wallet,17,Apr,4
+2026-04-24,Walk-in,Female,Egg(Big) Retail,Retail,5600.0,4.0,22400.0,First Monie wallet,17,Apr,4
+2026-04-25,Ngozi,Female,Egg(Big),Wholesale,5400.0,60.0,324000.0,First Bank,17,Apr,4
+2026-04-25,Ngozi,Female,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Bank,17,Apr,4
+2026-04-25,Joy Rukpokwu,Female,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Monie wallet,17,Apr,4
+2026-04-25,Marshall,Male,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Monie wallet,17,Apr,4
+2026-04-26,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,2.0,11200.0,First Monie wallet,17,Apr,4
+2026-04-27,Walk-in,Male,Egg(Medium),Retail,5000.0,1.0,5000.0,First Monie wallet,18,Apr,4
+2026-04-27,Eze,Male,Egg(Medium),Wholesale,5000.0,13.0,65000.0,First Monie wallet,18,Apr,4
+2026-04-27,Mpi,Male,Egg(Big) Retail,Retail,5600.0,7.0,39200.0,First Monie wallet,18,Apr,4
+2026-04-27,Calistus,Male,Egg(Medium),Wholesale,5000.0,120.0,600000.0,First Monie wallet,18,Apr,4
+2026-04-27,Calistus,Male,Egg(Big),Wholesale,5400.0,20.0,108000.0,First Monie wallet,18,Apr,4
+2026-04-27,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,2.0,11200.0,First Monie wallet,18,Apr,4
+2026-04-27,Joy Omagwa,Female,Egg(Big),Wholesale,5400.0,45.0,243000.0,First Monie wallet,18,Apr,4
+2026-04-28,Michael,Male,Egg(Medium),Wholesale,5000.0,11.0,55000.0,First Monie wallet,18,Apr,4
+2026-04-28,Marshall,Male,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Monie wallet,18,Apr,4
+2026-04-28,Uchechi,Female,Egg(Big),Wholesale,5400.0,70.0,378000.0,First Monie wallet,18,Apr,4
+2026-04-28,Uchechi,Female,Egg(Medium),Wholesale,5000.0,40.0,200000.0,First Monie wallet,18,Apr,4
+2026-04-28,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,3.0,16800.0,First Monie wallet,18,Apr,4
+2026-04-29,Akunna,Female,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Bank,18,Apr,4
+2026-04-30,Eze,Male,Egg(Medium),Wholesale,5000.0,13.0,65000.0,First Monie wallet,18,Apr,4
+2026-04-30,Walk-in,Male,Egg(Medium),Retail,5200.0,1.0,5200.0,First Monie wallet,18,Apr,4
+2026-04-30,Paul,Male,Egg(Medium),Wholesale,5000.0,70.0,350000.0,First Bank,18,Apr,4
+2026-04-30,Paul,Male,Egg(Big),Wholesale,5400.0,120.0,648000.0,First Bank,18,Apr,4
+2026-05-01,Uche Utochukwu,Female,Egg(Big),Wholesale,5400.0,10.0,54000.0,First Monie wallet,18,May,5
+2026-05-01,Uche Utochukwu,Female,Egg(Medium),Wholesale,5000.0,190.0,950000.0,First Monie wallet,18,May,5
+2026-05-01,Anwuri,Female,Egg(Medium),Wholesale,5000.0,20.0,100000.0,First Monie wallet,18,May,5
+2026-05-01,Anwuri,Female,Egg(Big),Wholesale,5400.0,20.0,108000.0,First Monie wallet,18,May,5
+2026-05-01,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,2.0,11200.0,First Monie wallet,18,May,5
+2026-05-01,Oze,Male,Egg(Big) Retail,Retail,5600.0,4.0,22400.0,First Monie wallet,18,May,5
+2026-05-01,Oze,Male,Egg(Medium),Wholesale,5200.0,10.0,52000.0,First Monie wallet,18,May,5
+2026-05-01,Michael,Male,Egg(Medium),Wholesale,5200.0,11.0,57200.0,First Monie wallet,18,May,5
+2026-05-02,Marshall,Male,Egg(Medium),Wholesale,5200.0,20.0,104000.0,First Monie wallet,18,May,5
+2026-05-02,Ngozi,Female,Egg(Medium),Wholesale,5200.0,67.0,348400.0,First Bank,18,May,5
+2026-05-02,Ngozi,Female,Egg(Big),Wholesale,5400.0,81.0,437400.0,First Bank,18,May,5
+2026-05-02,Wigwe,Female,Egg(Medium),Wholesale,5200.0,1.0,5200.0,First Monie wallet,18,May,5
+2026-05-03,Joy Omagwa,Female,Egg(Big),Wholesale,5400.0,40.0,216000.0,First Monie wallet,18,May,5
+2026-05-03,Joy Omagwa,Female,Egg(Medium),Wholesale,5200.0,20.0,104000.0,First Monie wallet,18,May,5
+2026-05-03,Michael,Male,Egg(Medium),Wholesale,5200.0,4.0,20800.0,First Bank,18,May,5
+2026-05-03,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,1.0,5600.0,First Monie wallet,18,May,5
+2026-05-03,Marshall,Male,Egg(Medium),Wholesale,5200.0,20.0,104000.0,First Monie wallet,18,May,5
+2026-05-04,Joy Omagwa,Female,Egg(Big),Wholesale,5400.0,40.0,216000.0,First Monie wallet,19,May,5
+2026-05-04,Joy Omagwa,Female,Egg(Medium),Wholesale,5200.0,20.0,104000.0,First Monie wallet,19,May,5
+2026-05-04,Michael,Male,Egg(Medium),Wholesale,5200.0,4.0,20800.0,First Monie wallet,19,May,5
+2026-05-04,Wigwe,Female,Egg(Big) Retail,Retail,5600.0,1.0,5600.0,First Monie wallet,19,May,5
+2026-05-04,Marshall,Male,Egg(Medium),Wholesale,5200.0,20.0,104000.0,First Monie wallet,19,May,5
+2026-05-05,Eze,Male,Egg(Medium),Wholesale,5200.0,30.0,156000.0,First Monie wallet,19,May,5
+2026-05-05,Calistus,Male,Egg(Big),Wholesale,5400.0,60.0,324000.0,First Bank,19,May,5
+2026-05-05,Calistus,Male,Egg(Medium),Wholesale,5200.0,50.0,260000.0,First Bank,19,May,5
+2026-05-05,Oze,Male,Egg(Medium),Wholesale,5200.0,10.0,52000.0,First Monie wallet,19,May,5
+2026-05-06,Calistus,Male,Egg(Medium),Wholesale,5200.0,50.0,260000.0,First Bank,19,May,5
+2026-05-06,Calistus,Male,Egg(Big),Wholesale,5400.0,50.0,270000.0,First Bank,19,May,5
+2026-05-06,Michael,Male,Egg(Medium),Wholesale,5200.0,13.0,67600.0,First Monie wallet,19,May,5
+2026-05-06,Michael,Male,Egg(Medium),Wholesale,5200.0,5.0,26000.0,First Monie wallet,19,May,5
+2026-05-06,Onyi,Female,Egg(Medium),Wholesale,5200.0,95.0,494000.0,First Monie wallet,19,May,5
+2026-05-06,Onyi,Female,Egg(Big),Wholesale,5400.0,22.0,118800.0,First Monie wallet,19,May,5
+2026-05-06,Friday,Male,Egg(Medium),Wholesale,5200.0,50.0,260000.0,First Monie wallet,19,May,5
